@@ -66,6 +66,7 @@ double	BitcoinExchange::parseValue( const std::string &token ) {
 
 	if (token.empty())
 		throw std::invalid_argument("Error: bad input");
+	errno = 0;
 	value = std::strtod(token.c_str(), &end);
 	if (end == token.c_str() || *end != '\0' || errno == ERANGE)
 		throw std::invalid_argument("Error: bad input");

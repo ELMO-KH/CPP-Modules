@@ -17,39 +17,41 @@ RPN::~RPN() {}
 
 void RPN::calculate(const std::string& expression) {
     std::istringstream iss(expression);
+    std::stack<int> operands;
     std::string token;
 
     while (iss >> token) {
         if (token == "+" || token == "-" || token == "*" || token == "/") {
-            if (this->_stack.size() < 2) {
+            if (operands.size() < 2) {
                 throw std::runtime_error("Error");
             }
-            int b = this->_stack.top();
-            this->_stack.pop();
-            int a = this->_stack.top();
-            this->_stack.pop();
+            int b = operands.top();
+            operands.pop();
+            int a = operands.top();
+            operands.pop();
 
-            if (token == "+") this->_stack.push(a + b);
-            else if (token == "-") this->_stack.push(a - b);
-            else if (token == "*") this->_stack.push(a * b);
+            if (token == "+") operands.push(a + b);
+            else if (token == "-") operands.push(a - b);
+            else if (token == "*") operands.push(a * b);
             else if (token == "/") {
                 if (b == 0) throw std::runtime_error("Error");
-                this->_stack.push(a / b);
+                operands.push(a / b);
             }
         } else {
-            if (token.length() != 1 || !isdigit(token[0])) {
+            if (token.length() != 1 || !std::isdigit(static_cast<unsigned char>(token[0]))) {
                 throw std::runtime_error("Error");
             }
             int value;
             std::stringstream ss(token);
             ss >> value;
-            this->_stack.push(value);
+            operands.push(value);
         }
     }
 
-    if (this->_stack.size() != 1) {
+    if (operands.size() != 1) {
         throw std::runtime_error("Error");
     }
 
+    this->_stack = operands;
     std::cout << this->_stack.top() << std::endl;
 }

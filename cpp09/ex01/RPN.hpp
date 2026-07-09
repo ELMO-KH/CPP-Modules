@@ -6,6 +6,7 @@
 #include <stack>
 #include <sstream>
 #include <stdexcept>
+#include <cctype>
 
 class RPN {
 private:
