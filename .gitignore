@@ -36,11 +36,4 @@
 /cpp09/ex02/PmergeMe
 
 # Other build results
-*.so
 /cpp09/ex01/reuse_test
-/test_function_ptr_call/attacker
-/test_function_ptr_call/program1
-/test_function_ptr_call/program2
-/test_function_ptr_call/programA
-/test_function_ptr_call/programB
-/test_function_ptr_call/victim
