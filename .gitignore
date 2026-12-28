@@ -1,0 +1,46 @@
+# Object files
+*.o
+
+# Programs built by the Makefiles
+/cpp00/ex00/megaphone
+/cpp00/ex01/contact
+/cpp01/ex00/zombie
+/cpp01/ex01/zombie
+/cpp01/ex02/ex02
+/cpp01/ex03/violence
+/cpp01/ex04/sed_is_for_losers
+/cpp01/ex05/Harl
+/cpp01/ex06/harlFilter
+/cpp02/ex00/fixed
+/cpp02/ex01/fixed
+/cpp02/ex02/fixed
+/cpp02/ex03/bsp
+/cpp03/ex00/claptrap
+/cpp03/ex01/scavtrap
+/cpp03/ex02/fragtrap
+/cpp04/ex00/animal
+/cpp04/ex01/animal
+/cpp04/ex02/animal
+/cpp05/ex00/bureaucrat
+/cpp05/ex01/form
+/cpp05/ex02/forms_28b
+/cpp05/ex03/intern
+/cpp06/ex00/convert
+/cpp06/ex01/serialize
+/cpp06/ex02/identify
+/cpp07/ex00/ex00
+/cpp07/ex01/ex01
+/cpp07/ex02/ex02
+/cpp09/ex00/btc
+/cpp09/ex01/RPN
+/cpp09/ex02/PmergeMe
+
+# Other build results
+*.so
+/cpp09/ex01/reuse_test
+/test_function_ptr_call/attacker
+/test_function_ptr_call/program1
+/test_function_ptr_call/program2
+/test_function_ptr_call/programA
+/test_function_ptr_call/programB
+/test_function_ptr_call/victim
